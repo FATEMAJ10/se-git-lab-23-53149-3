@@ -1,0 +1,6 @@
+As a user, I want to register and log in so that I can securely access my account.
+
+Acceptance Criteria:
+1. User can register with username and password.
+2. User can log in with valid credentials.
+3. Invalid credentials should show an error message.
